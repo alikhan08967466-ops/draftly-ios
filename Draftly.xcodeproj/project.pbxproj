@@ -1,0 +1,171 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B1001 /* DraftlyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1001 /* DraftlyApp.swift */; };
+		B1002 /* AppTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1002 /* AppTab.swift */; };
+		B1003 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1003 /* AppModel.swift */; };
+		B1004 /* DraftModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1004 /* DraftModels.swift */; };
+		B1005 /* CloudSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1005 /* CloudSyncService.swift */; };
+		B1006 /* AppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1006 /* AppView.swift */; };
+		B1007 /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1007 /* SignInView.swift */; };
+		B1008 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1008 /* HomeView.swift */; };
+		B1009 /* TemplatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1009 /* TemplatesView.swift */; };
+		B1010 /* EditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1010 /* EditorView.swift */; };
+		B1011 /* CommentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1011 /* CommentsView.swift */; };
+		B1012 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1012 /* ProfileView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F0001 /* Draftly.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Draftly.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F0002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Draftly/Info.plist; sourceTree = SOURCE_ROOT; };
+		F1001 /* DraftlyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Draftly/DraftlyApp.swift; sourceTree = SOURCE_ROOT; };
+		F1002 /* AppTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Draftly/App/AppTab.swift; sourceTree = SOURCE_ROOT; };
+		F1003 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Draftly/App/AppModel.swift; sourceTree = SOURCE_ROOT; };
+		F1004 /* DraftModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Draftly/Models/DraftModels.swift; sourceTree = SOURCE_ROOT; };
+		F1005 /* CloudSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Draftly/Services/CloudSyncService.swift; sourceTree = SOURCE_ROOT; };
+		F1006 /* AppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Draftly/App/AppView.swift; sourceTree = SOURCE_ROOT; };
+		F1007 /* SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Draftly/Features/Auth/SignInView.swift; sourceTree = SOURCE_ROOT; };
+		F1008 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Draftly/Features/Home/HomeView.swift; sourceTree = SOURCE_ROOT; };
+		F1009 /* TemplatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Draftly/Features/Templates/TemplatesView.swift; sourceTree = SOURCE_ROOT; };
+		F1010 /* EditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Draftly/Features/Editor/EditorView.swift; sourceTree = SOURCE_ROOT; };
+		F1011 /* CommentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Draftly/Features/Comments/CommentsView.swift; sourceTree = SOURCE_ROOT; };
+		F1012 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Draftly/Features/Profile/ProfileView.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		G0001 = {
+			isa = PBXGroup;
+			children = (G0002, G0003);
+			sourceTree = "<group>";
+		};
+		G0002 = {
+			isa = PBXGroup;
+			name = Draftly;
+			children = (F0002, F1001, F1002, F1003, F1004, F1005, F1006, F1007, F1008, F1009, F1010, F1011, F1012);
+			sourceTree = "<group>";
+		};
+		G0003 = {
+			isa = PBXGroup;
+			name = Products;
+			children = (F0001);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		P3001 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		P3002 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		P3003 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (B1001, B1002, B1003, B1004, B1005, B1006, B1007, B1008, B1009, B1010, B1011, B1012);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		T4001 = {
+			isa = PBXNativeTarget;
+			name = Draftly;
+			productName = Draftly;
+			productType = "com.apple.product-type.application";
+			productReference = F0001;
+			buildConfigurationList = C6001;
+			buildPhases = (P3003, P3001, P3002);
+			buildRules = ();
+			dependencies = ();
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		R5001 = {
+			isa = PBXProject;
+			mainGroup = G0001;
+			productRefGroup = G0003;
+			targets = (T4001);
+			buildConfigurationList = C6002;
+			developmentRegion = en;
+			compatibilityVersion = "Xcode 14.0";
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			projectDirPath = "";
+			projectRoot = "";
+			attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600;};
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		BC7001 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+		};
+		BC7002 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+		};
+		BC7101 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Draftly/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Draftly;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				SWIFT_STRICT_CONCURRENCY = complete;
+			};
+		};
+		BC7102 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Draftly/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Draftly;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				SWIFT_STRICT_CONCURRENCY = complete;
+			};
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C6001 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (BC7101, BC7102);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C6002 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (BC7001, BC7002);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = R5001;
+}
